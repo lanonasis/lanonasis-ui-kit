@@ -1,0 +1,8 @@
+Backlog / TODOs
+
+- Add bundler (tsup/rollup) to emit `dist` and exports map.
+- Wire `npm run build` for publish flow and CI.
+- Create GitHub Actions: `tsc`, `eslint`, `build-storybook` on PRs; publish on tag.
+- Add component tests with Vitest and minimal coverage gate.
+- Audit package exports and subpath imports for consumers.
+

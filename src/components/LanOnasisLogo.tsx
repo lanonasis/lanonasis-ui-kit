@@ -1,0 +1,21 @@
+import * as React from "react";
+
+export function LanOnasisLogo({ className = "h-6 w-6" }: { className?: string }) {
+  return (
+    <svg
+      viewBox="0 0 36 36"
+      className={className}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <title>Lan Onasis Logo</title>
+      <path
+        fill="hsl(var(--brand-green))"
+        d="M33 3c-7-3-15-3-15-3S10 0 3 3C0 18 3 31 18 36c15-5 18-18 15-33z"
+      />
+      <path
+        fill="hsl(var(--brand-dark-blue))"
+        d="M18 33.884C6.412 29.729 1.961 19.831 4.76 4.444C11.063 2.029 17.928 2 18 2c.071 0 6.958.04 13.24 2.444c2.799 15.387-1.652 25.285-13.24 29.44z"
+      />
+    </svg>
+  );
+}
